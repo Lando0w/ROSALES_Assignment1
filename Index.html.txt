@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Homepage</title>
+</head>
+<body>
+
+    <h1>Welcome to My Website</h1>
+
+    <p>Hello! Welcome to my website.</p>
+
+    <dl>
+        <dt><a href="class.html">My Class Schedule</a></dt>
+        <dd>View my class schedule.</dd>
+
+        <dt><a href="about.html">About Me</a></dt>
+        <dd>Learn more about me.</dd>
+    </dl>
+
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About Me</title>
+</head>
+<body>
+
+    <h1>About Me</h1>
+
+    <dl>
+        <dt>Name</dt>
+        <dd>Rolan Rosales</dd>
+
+        <dt>Course & Section</dt>
+        <dd>BSIT-1F</dd>
+
+        <dt>Age</dt>
+        <dd>18 years old</dd>
+
+        <dt>Degree</dt>
+        <dd>Bachelor of Science in Information Technology</dd>
+
+        <dt>Hobbies</dt>
+        <dd>Playing online games such as Valorant, Crossfire, and Roblox</dd>
+        <dd>Listening to music</dd>
+        <dd>Using my phone</dd>
+    </dl>
+
+    <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

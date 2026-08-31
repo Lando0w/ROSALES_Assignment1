@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Class Schedule</title>
+</head>
+<body>
+
+    <h1>My Class Schedule</h1>
+
+    <p>Below is my class schedule for this course subject.</p>
+
+    <dl>
+        <dt>NSTP 101</dt>
+        <dd>EDP Code:06585</dd>
+        <dd>Room: FLD</dd>
+
+        <dt>PE 101</dt>
+        <dd>EDP Code:06577</dd>
+        <dd>Room: 7FHS</dd>
+
+        <dt>CC-INTCOM11</dt>
+        <dd>EDP Code:06569</dd>
+        <dd>Room: 539</dd>
+        
+        <dt>MATH 101</dt>
+        <dd>EDP Code:06551</dd>
+        <dd>Room: 521</dd>
+        
+        <dt>SOCIO 101</dt>
+        <dd>EDP Code:06536</dd>
+        <dd>Room: 516</dd>
+        
+        <dt>ENTREP 101</dt>
+        <dd>EDP Code:06544</dd>
+        <dd>Room: 516</dd>
+        
+        <dt>CC-COMPROG11</dt>
+        <dd>EDP Code:06510</dd>
+        <dd>Room: 530A</dd>
+        
+        <dt>CC-COMPROG11 LAB</dt>
+        <dd>EDP Code:</dd>
+        <dd>Room: 544</dd>
+        
+        <dt>IT-WEBDEV11</dt>
+        <dd>EDP Code:</dd>
+        <dd>Room: 544</dd>
+        
+        <dt>IT-WEBDEV11</dt>
+        <dd>EDP Code:065494</dd>
+        <dd>Room: 544</dd>
+    </dl>
+
+    <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>
